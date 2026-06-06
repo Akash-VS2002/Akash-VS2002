@@ -1,15 +1,39 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=AKASH%20V%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Data%20Analyst&descAlignY=62&descSize=16"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=AKASH%20V%20S&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Akash V S</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=AI+Engineer+%7C+Data+Scientist;Machine+Learning+%26+Generative+AI+Developer;Building+Intelligent+AI+Applications+with+LLMs+and+RAG;Transforming+Data+Into+Actionable+Insights"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=850&lines=AI+Engineer+%7C+Data+Scientist;Machine+Learning+%26+Generative+AI+Developer;Building+Intelligent+Applications+with+LLMs+%26+RAG;Transforming+Data+Into+Actionable+Insights;Deep+Learning+%7C+NLP+%7C+Agentic+AI+%7C+Analytics" />
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Akash-VS2002&label=Profile%20Views&color=70A5FD&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=Akash-VS2002&label=Profile%20Views&color=70A5FD&style=flat-square" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="mailto:akashakash4542@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Akash-VS2002">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
+
 </p>
 
 ---
@@ -24,15 +48,16 @@ class AkashVS:
     def __init__(self):
         self.name = "Akash V S"
         self.location = "Kerala, India"
-        self.role = "AI Engineer | Data Scientist"
-        self.degree = "Master of Computer Applications (MCA)"
+        self.role = "AI Engineer | Data Scientist | Data Analyst"
+        self.education = "Master of Computer Applications (MCA)"
 
-        self.stack = [
+        self.skills = [
             "Python",
             "Machine Learning",
             "Deep Learning",
             "Generative AI",
             "NLP",
+            "LLMs",
             "RAG",
             "LangGraph",
             "TensorFlow",
@@ -44,17 +69,17 @@ class AkashVS:
             "SQL"
         ]
 
-        self.currentlyLearning = [
+        self.currently_learning = [
             "Agentic AI",
             "Advanced RAG",
             "MLOps",
             "AWS",
-            "LangChain",
-            "Cloud Deployment"
+            "Cloud Deployment",
+            "Multi-Agent Systems"
         ]
 
-        self.funFact = (
-            "I enjoy building AI systems that solve real-world problems."
+        self.fun_fact = (
+            "I love building AI systems that solve real-world problems."
         )
 
     def motto(self):
@@ -65,37 +90,57 @@ class AkashVS:
 
 ## 🚀 Tech Stack
 
-### Languages
+### 💻 Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
 
-### Frameworks & AI
+### 🤖 AI / ML / Deep Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-5C2D91?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-00C853?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat-square)
+
+### ⚙ Frameworks
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square\&logo=flask\&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
 
-### Cloud & DevOps
+### ☁ Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
 
-### Databases
+### 🗄 Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
 
-### Analytics & Tools
+### 📊 Analytics
 
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square\&logo=python\&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+---
+
+## ⚡ AI Engineer Dashboard
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akash-VS2002&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Akash-VS2002&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akash-VS2002&theme=tokyonight"/>
+</p>
 
 ---
 
@@ -123,10 +168,18 @@ class AkashVS:
 
 ---
 
-## 📈 Contribution Graph
+## 📈 Contribution Activity Graph
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akash-VS2002&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Akash-VS2002/Akash-VS2002/output/github-contribution-grid-snake-dark.svg"/>
 </p>
 
 ---
@@ -139,29 +192,29 @@ class AkashVS:
 
 ---
 
-# 💼 Work Experience
+# 💼 Internship Experience
 
 <details>
 <summary><b>Zecser Business | AI Intern | Sep 2025 – Nov 2025</b></summary>
 
-> Python • NLP • Machine Learning • Deep Learning • Django • Flask • Streamlit
+> Python • NLP • Deep Learning • Machine Learning • Django • Flask • Streamlit
 
-* Built NLP pipelines for text classification and sentiment analysis.
-* Worked on data preprocessing and feature engineering workflows.
-* Developed AI applications using Django, Flask, and Streamlit.
-* Collaborated with Django and React teams to integrate AI modules.
+* Developed NLP pipelines for text classification and sentiment analysis.
+* Performed data preprocessing and feature engineering.
+* Built AI-powered applications using Django, Flask, and Streamlit.
+* Collaborated with Django and React teams for AI integration.
 
 </details>
 
 <details>
 <summary><b>Zoople Technologies | Data Science Intern | Jan 2026 – Feb 2026</b></summary>
 
-> Python • Pandas • SQL • Machine Learning • Data Visualization
+> Python • SQL • Pandas • Machine Learning • Analytics
 
 * Conducted exploratory data analysis on real-world datasets.
-* Applied regression, classification, and clustering techniques.
-* Built predictive models using Scikit-learn and Python.
-* Created visualizations and stakeholder-ready reports.
+* Applied regression, classification, and clustering models.
+* Developed predictive models using Scikit-learn.
+* Created business-focused reports and visualizations.
 
 </details>
 
@@ -171,27 +224,28 @@ class AkashVS:
 
 <div align="center">
 
-| Project                         | Stack                           | Highlights                                                             |
-| ------------------------------- | ------------------------------- | ---------------------------------------------------------------------- |
-| **Fake News Detection System**  | TensorFlow, NLP, BiLSTM         | Achieved **82% accuracy**, text preprocessing, classification pipeline |
-| **AI-Powered Health Assistant** | LLMs, RAG, LangGraph, Vector DB | Context-aware healthcare assistant with retrieval and web search       |
-| **Hospital Demand Forecasting** | XGBoost, Streamlit, Python      | Forecasting system with MAE, RMSE, MAPE, R² evaluation metrics         |
+| Project                                                                                         | Stack                      | Highlights                                                                  |
+| ----------------------------------------------------------------------------------------------- | -------------------------- | --------------------------------------------------------------------------- |
+| [Fake News Detection System](https://github.com/Akash-VS2002/deep-learning-fake-news-detection) | TensorFlow, NLP, BiLSTM    | Achieved **82% Accuracy**, text preprocessing, deep learning classification |
+| [AI-Powered Health Assistant](https://github.com/Akash-VS2002/health-agentic-rag-system)        | LLMs, RAG, LangGraph       | Intelligent healthcare assistant using retrieval and reasoning              |
+| [Hospital Demand Forecasting](https://github.com/Akash-VS2002/Hospital-Demand-Forecasting)      | XGBoost, Streamlit, Python | Forecasting dashboard with MAE, RMSE, MAPE, R² metrics                      |
 
 </div>
 
 ---
 
-# 🏅 Achievements
+# 🏅 Achievements & Certifications
 
 <div align="center">
 
-| Emoji | Achievement         | Details                                                        |
-| ----- | ------------------- | -------------------------------------------------------------- |
-| 🎓    | MCA Graduate        | Specialized in AI, ML, Data Science                            |
-| 🤖    | AI Projects         | Built 5+ end-to-end AI and Data Science projects               |
-| 📊    | Analytics Expertise | Power BI dashboards and KPI reporting                          |
-| 🏆    | Certifications      | Data Science & Generative AI, AI Internship, IIT Kharagpur IoT |
-| 🚀    | Generative AI       | Hands-on experience with LLMs, RAG, Agentic AI, LangGraph      |
+| 🏆 Achievement       | Details                                            |
+| -------------------- | -------------------------------------------------- |
+| 🤖 AI Projects       | Built 5+ AI, ML and Data Science Projects          |
+| 📊 Analytics         | Developed Power BI Business Dashboards             |
+| 🎓 Certification     | Data Science & Generative AI Certification         |
+| 🚀 AI Internship     | Completed AI Internship at Zecser Business         |
+| 🌐 IIT Certification | Introduction to Internet of Things – IIT Kharagpur |
+| 🧠 GenAI             | Hands-on with LLMs, RAG, LangGraph, Agentic AI     |
 
 </div>
 
@@ -201,10 +255,10 @@ class AkashVS:
 
 <div align="center">
 
-| Degree                                | Institution                                       | Year      | Score       |
-| ------------------------------------- | ------------------------------------------------- | --------- | ----------- |
-| Master of Computer Applications (MCA) | Vidya Academy of Science and Technology, Thrissur | 2023-2025 | Update CGPA |
-| B.Sc Mathematics                      | Chinmaya Mission College, Thrissur                | 2019-2022 | Completed   |
+| Degree                                | Institution                                       | Year      |
+| ------------------------------------- | ------------------------------------------------- | --------- |
+| Master of Computer Applications (MCA) | Vidya Academy of Science and Technology, Thrissur | 2023–2025 |
+| B.Sc Mathematics                      | Chinmaya Mission College, Thrissur                | 2019–2022 |
 
 </div>
 
@@ -213,25 +267,41 @@ class AkashVS:
 # 📚 Currently Learning
 
 ```text
-🧱 Agentic AI        → LangGraph, Multi-Agent Systems
-🧱 Advanced RAG      → Hybrid Search, Retrieval Optimization
-🧱 MLOps             → CI/CD, Docker, Model Deployment
-🧱 Cloud Computing   → AWS Services, AI Infrastructure
-🧱 LLM Engineering   → Fine-Tuning, Evaluation, Prompt Optimization
-🧱 FastAPI           → Production AI APIs
+🧱 Agentic AI          → Multi-Agent Systems, LangGraph
+🧱 Advanced RAG        → Hybrid Search, Retrieval Optimization
+🧱 MLOps               → Docker, CI/CD, Model Deployment
+🧱 AWS                 → Cloud AI Infrastructure
+🧱 LLM Engineering     → Fine-Tuning & Evaluation
+🧱 FastAPI             → Production AI APIs
 ```
 
 ---
 
-## 📫 Connect With Me
+## 🎯 2026 Goals
 
-* 📧 Email: [akashakash4542@gmail.com](mailto:akashakash4542@gmail.com)
-* 🌍 Location: Kerala, India
-* 💻 GitHub: https://github.com/Akash-VS2002
-* 🔗 LinkedIn: Add Your LinkedIn URL
+```text
+✓ Become a Production-Ready AI Engineer
+✓ Build Enterprise-Grade RAG Systems
+✓ Master Agentic AI Architectures
+✓ Learn MLOps & AWS Deployment
+✓ Contribute to Open Source AI Projects
+✓ Deploy AI SaaS Applications
+```
+
+---
+
+## ⚡ Fun Quote
+
+<p align="center">
+<i>"Transforming Data into Intelligence, Intelligence into Impact."</i>
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,django,fastapi,flask,docker,aws,mysql,git,github,vscode"/>
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
 </p>
